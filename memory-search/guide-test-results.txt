@@ -1,0 +1,24 @@
+352 MB: joined yes, small number, stopped [8296455x1 8296952x1 ] after 13s, final file: SWAPPED
+354 MB: joined yes, crashed [8296954x1 8296955x1 ] after 12s, final file: unchanged
+356 MB: joined yes, crashed [8296953x1 8296957x2 ] after 18s, final file: unchanged
+355 MB: joined yes, nothing happened [8296953x1 8296955x1 ] after 45s, final file: unchanged
+357 MB: joined yes, crashed [8296953x3 ] after 11s, final file: unchanged
+353 MB: joined yes, nothing happened [8296953x1 8296955x1 ] after 45s, final file: unchanged
+355 MB: joined yes, crashed [8296953x3 8296956x1 ] after 18s, final file: unchanged
+353 MB: joined yes, nothing happened [8296953x2 8296954x3 8296955x2 8296957x2 ] after 45s, final file: unchanged
+351 MB: joined yes, crashed [] after 19s, final file: unchanged
+352 MB: joined yes, nothing happened [8296952x1 ] after 40s, final file: unchanged
+353 MB: joined yes, crashed [] after 21s, final file: unchanged
+350 MB: joined yes, nothing happened [] after 40s, final file: unchanged
+352 MB: joined yes, nothing happened [8296953x1 ] after 40s, final file: unchanged
+353 MB: joined yes, small number, stopped [8296457x1 8296953x3 ] after 14s, final file: SWAPPED
+352 MB: joined yes, nothing happened [8296953x2 ] after 40s, final file: unchanged
+352 MB: joined yes, crashed [8296953x1 8296958x1 ] after 18s, final file: unchanged
+354 MB: joined yes, nothing happened [8296953x1 8296955x1 ] after 40s, final file: unchanged
+350 MB: joined yes, small number, stopped [8296457x1 8296953x1 8296955x1 8296957x3 ] after 24s, final file: SWAPPED
+351 MB: joined yes, crashed [2087849x1 8296954x1 ] after 12s, final file: unchanged
+352 MB: joined yes, small number, stopped [8296455x1 8296953x1 ] after 9s, final file: SWAPPED
+353 MB: joined yes, small number, stopped [8290009x1 ] after 5s, final file: unchanged
+354 MB: joined yes, crashed [8296953x1 8296955x1 ] after 11s, final file: unchanged
+351 MB: joined yes, crashed [8296953x1 8296955x1 8296957x1 ] after 11s, final file: unchanged
+352 MB: joined yes, crashed [8296953x3 8296954x1 8296956x1 8296957x3 ] after 37s, final file: unchanged

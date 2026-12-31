@@ -1,0 +1,28 @@
+8 MB chunk, 2 GB memory
+books 6700: saves {chunk normal=3, entities normal=2} alive=no
+books 6660: saves {chunk normal=7, entities normal=9} alive=yes
+books 6620: saves {chunk normal=4, entities normal=4} alive=no
+books 6680: saves {chunk normal=3, entities cut off=1, entities normal=4} alive=no
+books 6580: saves {chunk normal=3, entities normal=2} alive=no
+books 6640: saves {chunk normal=7, entities normal=9} alive=yes
+
+33 MB chunk, 2 GB memory
+books 6300: saves {chunk normal=4, entities HOLE=1, entities normal=3} alive=no
+books 6420: saves {chunk normal=3, entities cut off=1, entities normal=2} alive=no
+books 6360: saves {chunk normal=4, entities HOLE=1, entities normal=3} alive=no
+books 6480: saves {chunk cut off=1, chunk normal=3, entities normal=3} alive=no
+books 6450: saves {chunk normal=4, entities cut off=1, entities normal=2} alive=no
+books 6330: saves {chunk normal=5, entities normal=5} alive=yes
+books 6300: saves {chunk normal=5, entities normal=5} alive=yes
+books 6390: saves {chunk normal=4, entities HOLE=1, entities normal=3} alive=no
+books 6360: saves {chunk normal=3, entities HOLE=1, entities normal=3} alive=no
+books 6420: saves {chunk normal=4, entities HOLE=1, entities normal=3} alive=no
+books 6340: saves {chunk normal=3, entities HOLE=1, entities normal=3} alive=no
+books 6260: saves {chunk normal=5, entities normal=5} alive=yes
+books 6260: saves {chunk normal=7, entities normal=8} alive=yes
+books 6320: saves {chunk normal=3, entities normal=4} alive=no
+books 6290: saves {chunk normal=3, entities HOLE=1, entities normal=5} alive=no
+books 6220: saves {chunk normal=12, entities normal=13} alive=yes
+books 6180: saves {chunk normal=11, entities normal=11} alive=yes
+books 6350: saves {chunk normal=3, entities cut off=1, entities normal=2} alive=yes
+books 6290: 

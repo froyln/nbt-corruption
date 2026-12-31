@@ -1,0 +1,31 @@
+lane3 world-cb reload [315m] joined after 40s [315m] saves seen 1 {normal=1} alive=yes    IO out of memory: 0 
+lane2 world-fill reload grep: /tmp/nbt-test/g2/log: No such file or directory [370m] joined after 40s [370m] saves seen 9 {normal=9} alive=yes    IO out of memory: 0 
+lane1 world-fill esc [355m] joined after 40s [355m] saves seen 6 {normal=6} alive=yes    IO out of memory: 0 
+lane1 world-fill esc [365m] joined after 37s [365m] saves seen 13 {normal=13} alive=no    IO out of memory: 0 
+lane2 world-fill reload grep: /tmp/nbt-test/g2/log: No such file or directory [385m] joined after 34s [385m] saves seen 9 {normal=9} alive=yes    IO out of memory: 0 
+lane3 world-cb reload [322m] joined after 40s [322m] saves seen 1 {normal=1} alive=yes    IO out of memory: 0 
+lane1 world-fill esc [375m] joined after 30s [375m] saves seen 11 {normal=11} alive=yes    IO out of memory: 0 
+lane3 world-cb reload grep: /tmp/nbt-test/g3/log: No such file or directory [329m] joined after 40s [329m] saves seen 2 {normal=2} alive=no    IO out of memory: 0 
+lane2 world-fill reload [400m] joined after 36s [400m] saves seen 7 {normal=7} alive=yes    IO out of memory: 0 
+lane1 world-fill esc [385m] joined after 32s [385m] saves seen 18 {normal=18} alive=yes    IO out of memory: 0 
+lane3 world-cb reload [336m] joined after 38s [336m] saves seen 7 {normal=7} alive=yes    IO out of memory: 0 
+lane2 world-fill reload [420m] joined after 37s [420m] saves seen 18 {normal=18} alive=yes    IO out of memory: 0 
+lane1 world-fill esc grep: /tmp/nbt-test/g1/log: No such file or directory [395m] joined after 37s [395m] saves seen 14 {normal=14} alive=yes    IO out of memory: 0 
+lane3 world-cb reload [342m] joined after 40s [342m] saves seen 3 {normal=3} alive=yes    IO out of memory: 0 
+lane2 world-fill reload [440m] joined after 40s [440m] saves seen 17 {normal=17} alive=yes    IO out of memory: 0 
+lane1 world-fill esc [355m] joined after 40s [355m] saves seen 5 {normal=5} alive=no    IO out of memory: 0 
+lane3 world-cb reload [315m] joined after 40s [315m] saves seen 1 {normal=1} alive=yes    IO out of memory: 0 
+lane2 world-fill reload [370m] joined after 40s [370m] saves seen 8 {normal=8} alive=yes    IO out of memory: 0 
+lane1 world-fill esc [365m] joined after 40s [365m] saves seen 12 {normal=12} alive=yes    IO out of memory: 0 
+lane3 world-cb reload [322m] joined after 40s [322m] saves seen 3 {normal=3} alive=yes    IO out of memory: 7 
+lane2 world-fill reload [385m] joined after 40s [385m] saves seen 8 {normal=8} alive=yes    IO out of memory: 0 
+lane1 world-fill esc [375m] joined after 40s [375m] saves seen 9 {normal=9} alive=no    IO out of memory: 0 
+lane2 world-fill reload [400m] joined after 36s [400m] saves seen 8 {normal=8} alive=yes    IO out of memory: 0 
+lane3 world-cb reload [329m] joined after 40s [329m] saves seen 2 {normal=2} alive=yes    IO out of memory: 0 
+lane1 world-fill esc [385m] joined after 26s [385m] saves seen 21 {normal=21} alive=no    IO out of memory: 0 
+lane2 world-fill reload [420m] joined after 30s [420m] saves seen 15 {normal=15} alive=yes    IO out of memory: 0 
+lane3 world-cb reload [336m] joined after 34s [336m] saves seen 3 {normal=3} alive=yes    IO out of memory: 0 
+lane1 world-fill esc [395m] joined after 33s [395m] saves seen 23 {normal=23} alive=yes    IO out of memory: 0 
+lane2 world-fill reload [440m] joined after 27s [440m] saves seen 18 {normal=18} alive=yes    IO out of memory: 0 
+lane3 world-cb reload [342m] joined after 34s [342m] saves seen 10 {normal=10} alive=yes    IO out of memory: 0 
+DONE

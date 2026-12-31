@@ -1,0 +1,29 @@
+books 6200: saves {chunk normal=3, entities HOLE=1, entities normal=3} alive=no
+books 6240: saves {chunk normal=3, entities HOLE=1, entities normal=4} alive=no
+books 6140: saves {chunk normal=11, entities normal=11} alive=yes
+books 6200: saves {chunk normal=11, entities normal=12} alive=yes
+books 6100-190-60: saves {chunk cut off=1, chunk normal=3, entities cut off=1, entities normal=4} alive=no
+books 6100-240-50: saves {chunk normal=4, entities HOLE=1, entities normal=4} alive=no
+books 6100-160-50: saves {chunk normal=3, entities normal=3} alive=no
+books 6100-210-40: saves {chunk normal=3, entities HOLE=1, entities normal=4} alive=no
+books 6100-190-60: saves {chunk cut off=1, chunk normal=3, entities cut off=1, entities normal=4} alive=no
+books 6100-240-50: saves {chunk normal=4, entities HOLE=1, entities normal=4} alive=no
+books 6100-160-50: saves {chunk normal=3, entities normal=3} alive=no
+books 6100-210-40: saves {chunk normal=3, entities HOLE=1, entities normal=4} alive=no
+books 6000-240-20: saves {chunk normal=4, entities HOLE=1, entities normal=3} alive=yes
+books 6000-230-15: saves {chunk normal=14, entities normal=12} alive=yes
+books 6000-255-15: saves {chunk normal=3, entities normal=3} alive=yes
+books 6200-200-50: saves {chunk normal=1, entities normal=3} alive=no
+books 6200-280-50: saves {chunk normal=3, entities normal=3} alive=no
+books 6200-150-50: saves {chunk normal=3, entities normal=4} alive=no
+books 6200-240-50: saves {chunk normal=12, entities normal=11} alive=yes
+books 6360: saves {chunk normal=3, entities cut off=1, entities normal=3} alive=no
+books 6280: saves {chunk normal=7, entities normal=7} alive=yes
+books 6240: saves {chunk normal=6, entities normal=7} alive=yes
+books 6320: saves {chunk normal=3, entities normal=3} alive=yes
+books 6300: saves {chunk normal=3, entities cut off=1, entities normal=3} alive=no
+books 6340: saves {chunk normal=4, entities HOLE=1, entities normal=3} alive=no
+books 6380: saves {chunk normal=4, entities HOLE=1, entities normal=3} alive=yes
+books 6260: saves {chunk normal=5, entities normal=6} alive=yes
+books 6250: saves {chunk normal=4, entities normal=4} alive=yes
+books 6180: saves {chunk normal=2, entities HOLE=1, entities normal=2} alive=yes

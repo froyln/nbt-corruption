@@ -1,0 +1,41 @@
+[355] saves {chunk HOLE=1, chunk normal=6, entities normal=7} alive=no
+[354] saves {chunk normal=6, entities HOLE=2, entities normal=5} alive=no
+[353] saves {chunk cut off=1, chunk normal=2, entities HOLE=1, entities normal=3} alive=yes
+355-bad-24694114124351 6146: {x=1610 ?:?,} {x=-1 minecraft:campfire:} {x=1606 minecraft:chest:repeating_command_block,chain_command_block,command_block,structure_block,structure_void,bedrock,jigsaw,barrier,writable_book,} {x=1610 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writ
+353-bad-24685704099525 -300: unreadable
+[357] saves {chunk normal=4, entities HOLE=1, entities normal=4} alive=no
+[358] saves {chunk normal=3, entities normal=2} alive=no
+[356] saves {chunk cut off=1, chunk normal=4, entities cut off=1, entities normal=3} alive=no
+356-bad-24763312992063 -300: unreadable
+[360] saves {chunk cut off=1, chunk normal=2, entities HOLE=1, entities normal=2} alive=no
+[352] saves {chunk HOLE=1, chunk normal=3, entities HOLE=1, entities normal=4} alive=yes
+360-bad-24810450923278 -300: unreadable
+352-bad-24824546886007 6145: {x=1610 ?:?,} {x=-1 minecraft:campfire:} {x=1606 minecraft:chest:repeating_command_block,chain_command_block,command_block,structure_block,structure_void,bedrock,jigsaw,barrier,writable_book,} {x=1610 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writ
+[359] saves {chunk normal=3, entities normal=3} alive=yes
+[352] saves {chunk HOLE=1, chunk normal=3, entities normal=4} alive=yes
+[356] saves {chunk HOLE=1, chunk normal=4, entities HOLE=1, entities normal=3} alive=no
+352-bad-24895996586033 5635: unreadable
+356-bad-24901877493762 6146: {x=1610 ?:?,} {x=-1 minecraft:campfire:} {x=1606 minecraft:chest:repeating_command_block,chain_command_block,command_block,structure_block,structure_void,bedrock,jigsaw,barrier,writable_book,} {x=1610 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writ
+[354] saves {chunk HOLE=1, chunk normal=9, entities normal=11} alive=yes
+354-bad-24940186684664 6148: {x=1610 ?:?,} {x=-1 minecraft:campfire:} {x=1606 minecraft:chest:repeating_command_block,chain_command_block,command_block,structure_block,structure_void,bedrock,jigsaw,barrier,writable_book,} {x=1610 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writ
+[355] saves {chunk normal=3, entities normal=4} alive=no
+[353] saves {chunk HOLE=1, chunk normal=3, entities normal=4} alive=no
+353-bad-24972124221239 6146: {x=1610 ?:?,} {x=-1 minecraft:campfire:} {x=1606 minecraft:chest:repeating_command_block,chain_command_block,command_block,structure_block,structure_void,bedrock,jigsaw,barrier,writable_book,} {x=1610 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writ
+[357] saves {chunk HOLE=2, chunk normal=4, entities HOLE=1, entities normal=5} alive=no
+357-bad-25017147786384 6148: {x=1610 ?:?,} {x=-1 minecraft:campfire:} {x=1606 minecraft:chest:repeating_command_block,chain_command_block,command_block,structure_block,structure_void,bedrock,jigsaw,barrier,writable_book,} {x=1610 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writ
+[358] saves {chunk HOLE=1, chunk normal=5, entities HOLE=1, entities normal=5} alive=no
+357-bad-25012688370304 6146: {x=1610 ?:?,} {x=-1 minecraft:campfire:} {x=1606 minecraft:chest:repeating_command_block,chain_command_block,command_block,structure_block,structure_void,bedrock,jigsaw,barrier,writable_book,} {x=1610 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writ
+358-bad-25031470112852 6149: {x=1610 ?:?,} {x=-1 minecraft:campfire:} {x=1606 minecraft:chest:repeating_command_block,chain_command_block,command_block,structure_block,structure_void,bedrock,jigsaw,barrier,writable_book,} {x=1610 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writable_book,} {x=1606 minecraft:chest:writ
+[361] saves {chunk HOLE=1, chunk normal=4, entities normal=5} alive=no
+361-bad-25051494375055 5634: unreadable
+[355] saves {chunk normal=6, entities HOLE=1, entities normal=4} alive=yes
+[353] saves {chunk cut off=1, chunk normal=2, entities normal=2} alive=yes
+353-bad-25104071151461 -4132550: unreadable
+[357] saves {chunk cut off=1, chunk normal=4, entities normal=5} alive=no
+357-bad-25132894566645 -4132550: unreadable
+[352] saves {chunk cut off=1, chunk normal=3, entities normal=4} alive=no
+352-bad-25159377195373 -300: unreadable
+[356] saves {chunk normal=3, entities normal=3} alive=no
+[354] saves {chunk normal=5, entities cut off=1, entities normal=2} alive=yes
+[358] saves {chunk normal=4, entities normal=3} alive=yes
+DONE

@@ -1,0 +1,3 @@
+#!/bin/bash
+cd /tmp/nbt-test
+for n in "$@"; do ./oneS.sh $n; grep -E 'Major' g4/gc.log | tail -40 | grep -oE '[0-9.]+s$' | sort -n | awk '{a[NR]=$1}END{print "   cleanup median "a[int((NR+1)/2)]}'; grep -a oversized g4/log | tail -4 | sed -E 's/.*\[([0-9:]+)\].*\((.*) bytes\).*nether\/([a-z]+).*/\1 \2 \3/' | tr '\n' ';'; echo; cat g4/steps; grep 'Major' g4/gc.log | tail -60 | sed -E 's/\[([0-9]+)[0-9.]*s.*->([0-9]+)M.*/\1:\2/' | grep -E '^[0-9]+:[0-9]+$' | tr '\n' ' '; echo; grep -E 'Live:' g4/gc.log | tail -12 | sed -E 's/ +/ /g' | cut -c1-90 | tail -4; grep -a "CHAT" g4/log | tail -2 | cut -c1-120; magick g4/end.png -resize 50% last.png; rm -rf g4 world-b12-$n; done; echo DONE

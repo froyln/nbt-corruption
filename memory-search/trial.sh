@@ -1,0 +1,11 @@
+#!/bin/bash
+# trial.sh ID HEAP SECONDS : own folder and own invisible screen, pause/unpause repeatedly
+S=/tmp/nbt-test; cd $S; I=$1; D=:8$I; G=$S/g$I; JV=~/.local/share/PrismLauncher/java/java-runtime-epsilon/bin/java
+mkdir -p $S/hits; cp $G/save-* $S/hits/ 2>/dev/null; rm -rf $G; mkdir -p $G/saves; cp game/options.txt $G/; cp -r ${4:-world-cb} "$G/saves/w"; export DISPLAY=$D
+Xvfb $D -screen 0 1000x640x24 >/dev/null 2>&1 & X=$!; sleep 1
+env -u WAYLAND_DISPLAY SDL_VIDEODRIVER=x11 LIBGL_ALWAYS_SOFTWARE=1 $JV -Xmx$2 -XX:+UseZGC -XX:+UseCompactObjectHeaders -XX:+UseStringDeduplication --sun-misc-unsafe-memory-access=allow --enable-native-access=ALL-UNNAMED -Xlog:gc:file=$G/gc.log -cp "$(cat w/clientcp)" net.minecraft.client.main.Main --username Tester --version 26.4.1 --gameDir $G --assetsDir $S/assets --assetIndex 36 --uuid 00000000000000000000000000000001 --accessToken 0 --versionType release --width 1000 --height 640 --quickPlaySingleplayer w > $G/log 2>&1 & P=$!
+for i in $(seq 40); do grep -q 'joined the game' $G/log && break; kill -0 $P 2>/dev/null || break; sleep 1; done; echo "[$2] joined after ${i}s"
+for w in $(xdotool search --class '.*'); do xdotool windowmove $w 0 0 2>/dev/null; xdotool windowfocus $w 2>/dev/null; done
+( cd w; $JV -Xmx80m -XX:+UseSerialGC -cp "out:$(cat cp)" Watch "$G/saves/w/dimensions/minecraft/the_nether/region/r.3.1.mca" $3 $G/save $P > $G/watch 2>&1 ) & W=$!
+E=$((SECONDS+$3)); while [ $SECONDS -lt $E ] && kill -0 $P 2>/dev/null; do case ${5:-esc} in reload) xdotool key t; sleep .15; xdotool type --delay 5 /reload; xdotool key Return; for q in 1 2 3 4 5 6; do xdotool key Escape; sleep .25; done;; f3t) xdotool keydown F3 key t keyup F3; for q in 1 2 3 4 5 6 7 8; do xdotool key Escape; sleep .3; done;; *) xdotool key Escape; sleep .4;; esac; done; import -window root $G/end.png 2>/dev/null
+wait $W; echo "[$2] $(grep saves $G/watch) alive=$(kill -0 $P 2>/dev/null && echo yes || echo no)"; echo "   IO out of memory: $(grep -a -c "OutOfMemoryError.*IO-Worker\|IO-Worker.*ERROR" $G/log)"; for f in $G/save-*; do [ -e $f ] && cp $f $S/hits/$I-$(date +%s)-$(basename $f); done; false && grep -a -i 'OutOfMemory' $G/log | sort | uniq -c | sort -rn | head -5 | cut -c1-170;  kill $P 2>/dev/null; sleep 1; kill -9 $P 2>/dev/null; kill $X
